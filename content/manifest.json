@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "enc": 1,
-  "seq": 8,
+  "seq": 9,
   "data_version": "23fda7d57b56f612",
   "books": [
     {
@@ -128,11 +128,123 @@
       "gz": 1
     },
     {
+      "path": "herb_img/桂枝.webp",
+      "sha256": "8aabddd61668e7721738a7b89fbdede051b5ab55471fa949957d0ca734e775e5",
+      "size": 101940,
+      "psha256": "16fed1778181ebdc41852bd26b519c2cd491f9232d1864c546934464e4bbe4b1",
+      "psize": 101912
+    },
+    {
+      "path": "herb_img/生姜.webp",
+      "sha256": "56230fe97ae1e2687d2e1b1375647b40d70ae9e1666af00f41f52a2acb581c75",
+      "size": 67678,
+      "psha256": "59c497410016524fd9955e2e0d9c9e36e0d9b9940a1639eae96f8a6f551674d8",
+      "psize": 67650
+    },
+    {
+      "path": "herb_img/白芷.webp",
+      "sha256": "0eb0b9926811ff6b2260e6586f7333fbfad0138c8e7064c274b1a1d38fa438de",
+      "size": 98152,
+      "psha256": "29cfd6e078c50813df40beedab00bb242e46992a809ca4a53c2847a10826abc3",
+      "psize": 98124
+    },
+    {
+      "path": "herb_img/紫苏叶.webp",
+      "sha256": "7d7bc01ed959546a70455498d77c7de12dcc777c9da724e75908380f79c40555",
+      "size": 134180,
+      "psha256": "317f3a5708a8722d7f9d0858ac475b9c0a5c65b52ff73d540180d4a479da18de",
+      "psize": 134152
+    },
+    {
+      "path": "herb_img/细辛.webp",
+      "sha256": "e0a4921aefe7903a585fe649bdb73d7894e23952d6ea9869cb455676bc7f3d9c",
+      "size": 107334,
+      "psha256": "f758211dbf417f4685446ec3f42494d8a042a17188be86538c0d6036d6e508c1",
+      "psize": 107306
+    },
+    {
+      "path": "herb_img/羌活.webp",
+      "sha256": "d57cc2f8bec6d9d3de595dbbdce5e8ae7cacb7f5ec1a4b428b2a61abe9d27517",
+      "size": 197646,
+      "psha256": "ac7d27bd2f192cf54af054fe4ff0f9f1cc1268ab097aa905f4654609c483d09d",
+      "psize": 197618
+    },
+    {
+      "path": "herb_img/胡荽.webp",
+      "sha256": "746e3f4c60b2493816368f284e523f715fd777fd58e7b3aa7dbba121a212af64",
+      "size": 71560,
+      "psha256": "dc90ddbd614dafe4fa3812430e370a05a2d5a20394e495947c9cab289735af44",
+      "psize": 71532
+    },
+    {
+      "path": "herb_img/苍耳子.webp",
+      "sha256": "83b565dbc195c8cadfb1d85d9520c88fdfb7c19deb24d6be392b115b82e0dce7",
+      "size": 143568,
+      "psha256": "c326ca793ea1fdf40e2bd968e4e9c1059bee053433ad4df8b0cadbbc1eee3eef",
+      "psize": 143540
+    },
+    {
+      "path": "herb_img/荆芥.webp",
+      "sha256": "8a1323e747cdf5e1df2dfdcda132e2aa474567edf9ace7a69016c6d26a9bf030",
+      "size": 179914,
+      "psha256": "01bcc309d0bac0888bf5aeaba923c343e828114ca61c7430d354ebb2895899fb",
+      "psize": 179886
+    },
+    {
+      "path": "herb_img/葱白.webp",
+      "sha256": "6f6136cc123a0c98794f64807d46ce27f27a1180b99734aa17309d1ef9c48730",
+      "size": 63976,
+      "psha256": "ce76f8958747f114b69f02efcc584620953ab93237cd828802c51f1ebc1bd820",
+      "psize": 63948
+    },
+    {
       "path": "herb_img/薄荷.webp",
       "sha256": "11828dc5a8a43a88f21953d177f47c565af9c754e6bb1f63dd78f55af59b07d8",
       "size": 86474,
       "psha256": "e79499d13ea554db68bd6eed0b95775199bd4689de796537dcd978bb9ba3f9a1",
       "psize": 86446
+    },
+    {
+      "path": "herb_img/藁本.webp",
+      "sha256": "61c5e766799d696862158a80396b9258f4947276ac22f7ba34d1078c76c3c571",
+      "size": 113196,
+      "psha256": "a46bc3ef01c96203ea115ad11b0c8663e15633495a7be9ceb2a46679c820028d",
+      "psize": 113168
+    },
+    {
+      "path": "herb_img/西河柳.webp",
+      "sha256": "7850073a37551227b8af2b048f8d094d3d74ba5116f5108f173a2604857e1fbd",
+      "size": 104508,
+      "psha256": "193cc046a4f50b6318b3071d45160f63d123f0a1c777b0c45a024c235dfe6ad4",
+      "psize": 104480
+    },
+    {
+      "path": "herb_img/辛夷.webp",
+      "sha256": "90c264b64eb202e8a7300b9b6128db39cf31d6357c035287b8252fb86d5d7e6b",
+      "size": 60720,
+      "psha256": "a48017918adf523c8bd2f38fe7b9c5f728fc9114f71a91bfd90235edb47e57d8",
+      "psize": 60692
+    },
+    {
+      "path": "herb_img/防风.webp",
+      "sha256": "1b0bca50b438c80ff459ccd462f626dfd6859eb303ca943ce21d3caf5cfa8384",
+      "size": 110342,
+      "psha256": "213146cca0b5b1fe7ab3f8fc843d5c5234e3ecf2945cb8c18969ac78fcbe56aa",
+      "psize": 110314
+    },
+    {
+      "path": "herb_img/香薷.webp",
+      "sha256": "bc624fe99190f66cd6532cab9e33137f945abdf9cf9dfff30bd8b95a2edac124",
+      "size": 198254,
+      "psha256": "12e8e75b53e94f6effca8412dd5201245a46923be833c2152270071960ed9739",
+      "psize": 198226
+    },
+    {
+      "path": "herb_img/麻黄.webp",
+      "sha256": "85a956de09a8fb1feba4bc94e027b39b76bb8bf654952e17e71ad2680faf2d73",
+      "size": 104598,
+      "psha256": "4bd95b58ccd16e5fe22058fcc612b16dbc5a9a0b85186eead0b854501cb19138",
+      "psize": 104570
     },
     {
       "path": "id_aliases.json",
