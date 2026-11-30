@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "enc": 1,
+  "seq": 7,
+  "data_version": "23fda7d57b56f612",
+  "books": [
+    {
+      "id": "internal",
+      "file": "data/internal.jsonl",
+      "module": "clinical",
+      "node_count": 2043,
+      "hash": "766cd23c4f7758d4"
+    },
+    {
+      "id": "surgery",
+      "file": "data/surgery.jsonl",
+      "module": "clinical",
+      "node_count": 725,
+      "hash": "16545f7f0a5affb0"
+    },
+    {
+      "id": "gynecology",
+      "file": "data/gynecology.jsonl",
+      "module": "clinical",
+      "node_count": 827,
+      "hash": "5b865183401b7dfc"
+    },
+    {
+      "id": "pediatrics",
+      "file": "data/pediatrics.jsonl",
+      "module": "clinical",
+      "node_count": 2091,
+      "hash": "cfdba7d80fcaabc3"
+    },
+    {
+      "id": "diagnostics",
+      "file": "data/diagnostics.jsonl",
+      "module": "diagnostic",
+      "node_count": 994,
+      "hash": "8b274e7959b90b15"
+    },
+    {
+      "id": "herb",
+      "file": "data/herb.jsonl",
+      "module": "herb",
+      "node_count": 4108,
+      "hash": "1b328e1f7c8d820d"
+    },
+    {
+      "id": "formula",
+      "file": "data/formula.jsonl",
+      "module": "formula",
+      "node_count": 2859,
+      "hash": "f7f019cac64a32f3"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/derive.jsonl",
+      "sha256": "794876135ec968281f749a45437072d3eeb28d24f5eb80877bdd9a60b96f1523",
+      "size": 147438,
+      "psha256": "64f5502396250261ff52d597b5ae592296ecec886a02b089c809d65b2582ecd3",
+      "psize": 147410
+    },
+    {
+      "path": "data/diagnostics.jsonl",
+      "sha256": "bc78e1e2d56134331a37e194b82238d6db03a0687e002d34c798afeda93f285e",
+      "size": 1349031,
+      "psha256": "8b274e7959b90b150aa066016bdd19ade3f406d1119bc8938e38309486d7c090",
+      "psize": 1349003
+    },
+    {
+      "path": "data/formula.jsonl",
+      "sha256": "f7c31f29b9d31c689dd23fe3f4987d0d39142cbb6b0290f1f38d510315ac0e90",
+      "size": 2660168,
+      "psha256": "f7f019cac64a32f30980525a06b3b1d1b4eec346a14b14e96d5e573be9189a3a",
+      "psize": 2660140
+    },
+    {
+      "path": "data/gynecology.jsonl",
+      "sha256": "0fbd76da3eee47e2a31ae09a91462d31daeadd1d0cc5dfe26f439d2543d6f14e",
+      "size": 1173991,
+      "psha256": "5b865183401b7dfc17f1f90aec80b5f693cea433a9210f860cee9f1a95ab3fa8",
+      "psize": 1173963
+    },
+    {
+      "path": "data/herb.jsonl",
+      "sha256": "ab4dc9cd7b40e4401706823bf4efa84ae9d29dd2883b1473ecb25bbbffa93dc7",
+      "size": 3553392,
+      "psha256": "1b328e1f7c8d820d61883f0173a7d1ff20a10d02c56a7edc37efe3a9a712de34",
+      "psize": 3553364
+    },
+    {
+      "path": "data/internal.jsonl",
+      "sha256": "e37b3ca1cf33146f81adaa8bef405d11b0841514391f8e5f9484ac8180220aec",
+      "size": 2560063,
+      "psha256": "766cd23c4f7758d4fc74001731bad14b5322a6bd4bf95b7d604afb42a5740473",
+      "psize": 2560035
+    },
+    {
+      "path": "data/pediatrics.jsonl",
+      "sha256": "45f694ca1ca33f861df6a08cc6fd3212e4df3314276d29951539448309c054f0",
+      "size": 2332011,
+      "psha256": "cfdba7d80fcaabc34b0d2ca9a8e440044ad7ba4eab3b4a579116b5c5f3d970c2",
+      "psize": 2331983
+    },
+    {
+      "path": "data/surgery.jsonl",
+      "sha256": "68796369fad299abfd06334ece1757776bbb8137cab3a92e4237f81984eaef46",
+      "size": 1332087,
+      "psha256": "16545f7f0a5affb00a483e3c2b83bfb47633b2518892bb21b34c7a3b0e8f1ff6",
+      "psize": 1332059
+    },
+    {
+      "path": "data/yian.jsonl",
+      "sha256": "69f23b2bee82965477204cdd1608231a14395498c31deb96f399a7569b5b8a31",
+      "size": 2720887,
+      "psha256": "2947572b10d7c0e4848ea383389b05bba90f0ad395e091d05ad320a7a6ed8f61",
+      "psize": 2720859
+    },
+    {
+      "path": "herb_img/薄荷.webp",
+      "sha256": "11828dc5a8a43a88f21953d177f47c565af9c754e6bb1f63dd78f55af59b07d8",
+      "size": 86474,
+      "psha256": "e79499d13ea554db68bd6eed0b95775199bd4689de796537dcd978bb9ba3f9a1",
+      "psize": 86446
+    },
+    {
+      "path": "id_aliases.json",
+      "sha256": "3cccd7750bd849b5f17908956b5c8a71f7e19393c714130ff1328c376ae1c125",
+      "size": 1676427,
+      "psha256": "31628315987237612a3169c80026fc2783a001fe2cdc3c84294ffafdfff42cc2",
+      "psize": 1676399
+    }
+  ]
+}
